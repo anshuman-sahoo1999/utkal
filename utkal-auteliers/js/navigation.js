@@ -35,6 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
       mobileNav.classList.add('open');
       document.body.style.overflow = 'hidden';
+      document.documentElement.style.overflow = 'hidden';
     };
 
     const closeMobileMenu = () => {
@@ -44,6 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
       mobileNav.classList.remove('open');
       document.body.style.overflow = '';
+      document.documentElement.style.overflow = '';
     };
 
     if (hamburgerBtn) {

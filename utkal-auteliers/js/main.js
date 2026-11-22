@@ -36,7 +36,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (heroSlider) {
     const slides = heroSlider.querySelectorAll('.hero-slide');
     const dots = heroSlider.querySelectorAll('.hero-dot');
-    const counterCurrent = heroSlider.querySelector('.hero-counter-current');
+    const counterCurrent = heroSlider.querySelector('.hero-counter-current, .current-slide');
     let currentSlide = 0;
     const totalSlides = slides.length;
     let slideInterval = null;
