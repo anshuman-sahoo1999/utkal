@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Portfolio & Selected Works — Utkal Auteliers | Luxury Interior Architecture</title>
+  <meta name="description" content="Explore selected residential, commercial, hospitality, and interior styling projects by Utkal Auteliers. High-end architectural photography and spatial narratives.">
+  <meta name="keywords" content="interior design portfolio, architectural works, luxury villas Bhubaneswar, contemporary interior photos, penthouse interior design, heritage architecture portfolio">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Portfolio & Selected Works — Utkal Auteliers">
+  <meta property="og:description" content="Discover our curated collection of contemporary residences, luxury apartments, and boutique commercial environments.">
+  <meta property="og:image" content="assets/images/image-11.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header header-solid-page" role="banner">
+    <div class="container header-inner">
+      <a href="index.html" class="header-brand" aria-label="Utkal Auteliers Home">
+        <img src="assets/logo/logo-transparent.png" alt="Utkal Auteliers Logo" class="brand-logo-img logo-default">
+        <img src="assets/logo/logo-white.png" alt="Utkal Auteliers Logo" class="brand-logo-img logo-white">
+      </a>
+
+      <nav class="nav-desktop" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="projects.html" class="nav-link active">Projects</a></li>
+          <li><a href="journal.html" class="nav-link">Journal</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="contact.html" class="btn btn-outline nav-cta">Start a Project</a>
+        </div>
+      </nav>
+
+      <button type="button" class="hamburger-btn" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="mobileNavOverlay">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay -->
+  <div class="mobile-nav-overlay" id="mobileNavOverlay" aria-modal="true" role="dialog" aria-label="Mobile Navigation Menu">
+    <div class="mobile-nav-header">
+      <img src="assets/logo/logo-white.png" alt="Utkal Auteliers" class="mobile-nav-logo">
+      <button type="button" class="mobile-nav-close-btn" aria-label="Close Navigation Menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    
+    <div class="mobile-nav-top">
+      <ul class="mobile-nav-list">
+        <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+        <li><a href="about.html" class="mobile-nav-link">About Studio</a></li>
+        <li><a href="services.html" class="mobile-nav-link">Our Services</a></li>
+        <li><a href="projects.html" class="mobile-nav-link active">Selected Projects</a></li>
+        <li><a href="journal.html" class="mobile-nav-link">Design Journal</a></li>
+        <li><a href="contact.html" class="mobile-nav-link">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="mobile-nav-footer">
+      <p>Flagship Atelier • Bhubaneswar • New Delhi</p>
+      <div class="mobile-quick-actions">
+        <a href="tel:+919437000000" class="mobile-quick-btn"><i class="fa-solid fa-phone"></i> Call Atelier</a>
+        <a href="https://wa.me/919437000000" target="_blank" rel="noopener noreferrer" class="mobile-quick-btn"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+      </div>
+      <a href="contact.html" class="btn btn-accent" style="width:100%; margin-top:0.5rem;">Start a Project</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- ==================== PAGE HERO ==================== -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-inner reveal reveal-fade-up">
+          <div class="page-breadcrumb">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <span>Projects</span>
+          </div>
+          <span class="eyebrow">Curated Works</span>
+          <h1 class="page-hero-title">
+            The Portfolio:<br>
+            <span class="serif-italic">Architecture, Light & Craft.</span>
+          </h1>
+          <p class="page-hero-desc">
+            Explore our architectural commissions and interior transformations. Tap or click any project to inspect its design narrative, material palette, and technical specifications.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GALLERY & FILTER SECTION ==================== -->
+    <section class="section section-lg bg-primary">
+      <div class="container">
+        
+        <!-- Category Filter Buttons (Touch Swipeable on Mobile) -->
+        <div class="portfolio-filters reveal reveal-fade-up" role="tablist" aria-label="Filter portfolio categories">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Works</button>
+          <button type="button" class="filter-btn" data-filter="Residential" role="tab" aria-selected="false">Residential</button>
+          <button type="button" class="filter-btn" data-filter="Commercial" role="tab" aria-selected="false">Commercial</button>
+          <button type="button" class="filter-btn" data-filter="Hospitality" role="tab" aria-selected="false">Hospitality</button>
+          <button type="button" class="filter-btn" data-filter="Interior Styling" role="tab" aria-selected="false">Interior Styling</button>
+        </div>
+
+        <!-- Portfolio Gallery Grid -->
+        <div class="portfolio-gallery-grid">
+          
+          <!-- Item 1: Konark Sun Pavilion (Residential) -->
+          <article class="portfolio-item project-card reveal reveal-fade-up" data-category="Residential" data-project-id="konark-pavilion">
+            <div class="project-media-wrapper aspect-landscape">
+              <span class="project-badge-float">Bhubaneswar • 2025</span>
+              <img src="assets/images/image-11.png" alt="The Konark Sun Pavilion" class="project-img">
+              <div class="project-card-overlay"></div>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-meta">Residential • Heritage Modern</span>
+                <h3 class="project-title">The Konark Sun Pavilion</h3>
+              </div>
+              <div class="project-location-year">
+                Bhubaneswar<br>2025
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 2: Villa Seraphina (Residential) -->
+          <article class="portfolio-item project-card reveal reveal-fade-up delay-1" data-category="Residential" data-project-id="villa-seraphina">
+            <div class="project-media-wrapper aspect-landscape">
+              <span class="project-badge-float">Puri Coastal • 2025</span>
+              <img src="assets/images/image-2.png" alt="Villa Seraphina Cantilever" class="project-img">
+              <div class="project-card-overlay"></div>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-meta">Residential • Coastal Villa</span>
+                <h3 class="project-title">Villa Seraphina Cantilever</h3>
+              </div>
+              <div class="project-location-year">
+                Puri Coastal Enclave<br>2025
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 3: Monolith Living Suite (Residential) -->
+          <article class="portfolio-item project-card reveal reveal-fade-up delay-2" data-category="Residential" data-project-id="monolith-living">
+            <div class="project-media-wrapper aspect-landscape">
+              <span class="project-badge-float">New Delhi • 2024</span>
+              <img src="assets/images/image-1.png" alt="The Monolith Living Suite" class="project-img">
+              <div class="project-card-overlay"></div>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-meta">Residential • Modern Living</span>
+                <h3 class="project-title">The Monolith Living Suite</h3>
+              </div>
+              <div class="project-location-year">
+                New Delhi<br>2024
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 4: Zen Sanctuary Suite (Interior Styling) -->
+          <article class="portfolio-item project-card reveal reveal-fade-up" data-category="Interior Styling" data-project-id="sanctuary-bedroom">
+            <div class="project-media-wrapper aspect-landscape">
+              <span class="project-badge-float">Bhubaneswar • 2025</span>
+              <img src="assets/images/image-3.png" alt="The Zen Sanctuary Suite" class="project-img">
+              <div class="project-card-overlay"></div>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-meta">Interior Styling • Master Retreat</span>
+                <h3 class="project-title">The Zen Sanctuary Suite</h3>
+              </div>
+              <div class="project-location-year">
+                Bhubaneswar<br>2025
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 5: Terrazzo Culinary Island (Residential) -->
+          <article class="portfolio-item project-card reveal reveal-fade-up delay-1" data-category="Residential" data-project-id="terrazzo-culinary">
+            <div class="project-media-wrapper aspect-landscape">
+              <span class="project-badge-float">Bengaluru • 2024</span>
+              <img src="assets/images/quad-kitchen.png" alt="Terrazzo & Brass Culinary Island" class="project-img">
+              <div class="project-card-overlay"></div>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-meta">Residential • Contemporary Kitchen</span>
+                <h3 class="project-title">Terrazzo & Fluted Timber Culinary Island</h3>
+              </div>
+              <div class="project-location-year">
+                Bengaluru<br>2024
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 6: Vanguard Corporate Atelier (Commercial) -->
+          <article class="portfolio-item project-card reveal reveal-fade-up delay-2" data-category="Commercial" data-project-id="vanguard-corporate">
+            <div class="project-media-wrapper aspect-landscape">
+              <span class="project-badge-float">Hyderabad • 2025</span>
+              <img src="assets/images/quad-boardroom.png" alt="Vanguard Atelier & Executive Boardroom" class="project-img">
+              <div class="project-card-overlay"></div>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-meta">Commercial • Boardroom</span>
+                <h3 class="project-title">Vanguard Atelier & Executive Boardroom</h3>
+              </div>
+              <div class="project-location-year">
+                Hyderabad<br>2025
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 7: The Saura Heritage Lounge (Hospitality) -->
+          <article class="portfolio-item project-card reveal reveal-fade-up" data-category="Hospitality" data-project-id="saura-heritage">
+            <div class="project-media-wrapper aspect-landscape">
+              <span class="project-badge-float">Bhubaneswar • 2025</span>
+              <img src="assets/images/image-10.png" alt="The Saura Heritage Lounge" class="project-img">
+              <div class="project-card-overlay"></div>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-meta">Hospitality • Cultural Salon</span>
+                <h3 class="project-title">The Saura Heritage Lounge</h3>
+              </div>
+              <div class="project-location-year">
+                Bhubaneswar<br>2025
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 8: Emerald Botanical Suite (Residential) -->
+          <article class="portfolio-item project-card reveal reveal-fade-up delay-1" data-category="Residential" data-project-id="emerald-suite">
+            <div class="project-media-wrapper aspect-landscape">
+              <span class="project-badge-float">Kolkata • 2025</span>
+              <img src="assets/images/image-9.png" alt="The Emerald Botanical Suite" class="project-img">
+              <div class="project-card-overlay"></div>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-meta">Residential • Luxury Apartment</span>
+                <h3 class="project-title">The Emerald Botanical Suite</h3>
+              </div>
+              <div class="project-location-year">
+                Kolkata<br>2025
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 9: The Slate & Fluted Oak Residence (Residential) -->
+          <article class="portfolio-item project-card reveal reveal-fade-up delay-2" data-category="Residential" data-project-id="slate-marble">
+            <div class="project-media-wrapper aspect-landscape">
+              <span class="project-badge-float">Mumbai • 2024</span>
+              <img src="assets/images/image-8.png" alt="The Slate & Fluted Oak Residence" class="project-img">
+              <div class="project-card-overlay"></div>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-meta">Residential • Penthouse</span>
+                <h3 class="project-title">The Slate & Fluted Oak Residence</h3>
+              </div>
+              <div class="project-location-year">
+                Mumbai Sea Face<br>2024
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CTA BANNER ==================== -->
+    <section class="cta-banner" aria-label="Inquire About Your Project">
+      <div class="cta-banner-inner reveal reveal-fade-up">
+        <span class="eyebrow eyebrow-light">Commission an Atelier Project</span>
+        <h2 class="cta-title">Envision Your Space with Utkal Auteliers.</h2>
+        <p class="cta-desc">
+          Every project begins with a careful listening session. Tell us about your site, lifestyle, and timeline.
+        </p>
+        <a href="contact.html" class="btn btn-accent">Initiate Project Inquiry</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== PROJECT DETAIL MODAL / DRAWER ==================== -->
+  <div class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-container">
+      <button type="button" class="modal-close-btn" aria-label="Close Project Modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="modal-hero-img-wrap">
+        <img src="" alt="" class="modal-hero-img">
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-header-meta">
+          <span class="modal-tags"></span>
+          <span class="modal-location-year" style="font-size:0.85rem; color:var(--text-secondary);"></span>
+        </div>
+        <h2 class="modal-title"></h2>
+
+        <div class="modal-content-grid">
+          <div class="modal-narrative">
+            <h4 style="font-size:1.15rem; margin-bottom:0.75rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--accent);">Spatial Overview</h4>
+            <p class="modal-overview"></p>
+
+            <h4 style="font-size:1.15rem; margin-top:2rem; margin-bottom:0.75rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--accent);">Design Concept</h4>
+            <p class="modal-concept"></p>
+          </div>
+
+          <div class="modal-specs-box">
+            <h4 style="font-size:0.95rem; text-transform:uppercase; letter-spacing:0.14em; margin-bottom:1.5rem; color:var(--text-primary);">Project Details</h4>
+            
+            <div class="modal-spec-row">
+              <span class="modal-spec-label">Built Area</span>
+              <span class="modal-spec-val modal-spec-area"></span>
+            </div>
+            
+            <div class="modal-spec-row">
+              <span class="modal-spec-label">Timeline</span>
+              <span class="modal-spec-val modal-spec-timeline"></span>
+            </div>
+
+            <div class="modal-spec-row">
+              <span class="modal-spec-label">Design Scope</span>
+              <span class="modal-spec-val modal-spec-scope"></span>
+            </div>
+
+            <div class="modal-spec-row" style="margin-top:1.5rem;">
+              <span class="modal-spec-label">Material Palette</span>
+              <div class="modal-palette"></div>
+            </div>
+
+            <div style="margin-top:2rem;">
+              <a href="contact.html" class="btn btn-primary" style="width:100%; font-size:0.78rem;">Inquire About This Style</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <img src="assets/logo/logo-transparent.png" alt="Utkal Auteliers" class="footer-logo-img">
+          <p class="footer-desc">
+            A contemporary interior design and architectural studio creating thoughtfully designed spaces with an uncompromising balance of aesthetics, functionality, and craftsmanship.
+          </p>
+          <p class="footer-statement">
+            "Thoughtfully Designed. Beautifully Experienced."
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="about.html" class="footer-link">About Studio</a></li>
+            <li><a href="services.html" class="footer-link">Our Services</a></li>
+            <li><a href="projects.html" class="footer-link">Selected Works</a></li>
+            <li><a href="journal.html" class="footer-link">Design Journal</a></li>
+            <li><a href="contact.html" class="footer-link">Contact & Inquiries</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Services</h4>
+          <ul class="footer-links-list">
+            <li><a href="services.html#residential" class="footer-link">Residential Architecture</a></li>
+            <li><a href="services.html#commercial" class="footer-link">Commercial Interiors</a></li>
+            <li><a href="services.html#space-planning" class="footer-link">Space Optimization</a></li>
+            <li><a href="services.html#visualization" class="footer-link">3D Architectural CGI</a></li>
+            <li><a href="services.html#styling" class="footer-link">Material Curation</a></li>
+            <li><a href="services.html#turnkey" class="footer-link">Turnkey Execution</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Studio Inquiries</h4>
+          <div class="footer-contact-info">
+            <p><strong>Flagship Atelier:</strong><br>Bhubaneswar, Odisha, India</p>
+            <p><strong>Direct Dialogue:</strong><br><a href="tel:+919437000000">+91 94370 00000</a></p>
+            <p><strong>Inquiries:</strong><br><a href="mailto:contact@utkalauteliers.com">contact@utkalauteliers.com</a></p>
+            <p style="margin-top:1rem; font-size:0.8rem; color:var(--text-light-muted);">
+              By Appointment • Monday to Saturday
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Utkal Auteliers. All rights reserved. Architectural excellence & bespoke interior design.</p>
+        <div class="footer-socials">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" aria-label="Back to Top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/portfolio.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

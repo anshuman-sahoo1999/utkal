@@ -1,0 +1,484 @@
+/* ==========================================================================
+   UTKAL AUTELIERS — RESPONSIVE STYLESHEET (ENHANCED LUXURY & MOBILE EDITION)
+   Flawless cross-device experience: Desktop, Laptop, Tablet, and Mobile (down to 320px)
+   ========================================================================== */
+
+/* --- Laptops & Mid Desktops (max-width: 1200px) --- */
+@media (max-width: 1200px) {
+  :root {
+    --fs-hero: clamp(2.4rem, 5.2vw, 4.4rem);
+    --space-2xl: 80px;
+    --space-3xl: 110px;
+  }
+
+  .material-library-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .services-editorial-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+  }
+
+  .footer-top {
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+    gap: 3rem;
+  }
+}
+
+/* --- Tablets & Landscape Phones (max-width: 992px) --- */
+@media (max-width: 992px) {
+  :root {
+    --fs-hero: clamp(2.2rem, 5vw, 3.6rem);
+    --fs-h1: clamp(2rem, 4vw, 3.2rem);
+    --fs-h2: clamp(1.65rem, 3vw, 2.4rem);
+    --space-xl: 48px;
+    --space-2xl: 64px;
+    --space-3xl: 96px;
+  }
+
+  /* Navigation Header adjustments */
+  .nav-desktop {
+    display: none;
+  }
+
+  .hamburger-btn {
+    display: flex;
+  }
+
+  .brand-logo-img {
+    height: 60px;
+  }
+
+  .footer-logo-img {
+    height: 68px;
+  }
+
+  /* Intro Section */
+  .intro-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .intro-content {
+    padding-right: 0;
+  }
+
+  .intro-media-frame img {
+    aspect-ratio: 16/10;
+  }
+
+  /* Philosophy */
+  .philosophy-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+  }
+
+  /* Material Library */
+  .material-library-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+
+  /* Selected Works / Portfolio Asymmetric Grid */
+  .grid-col-7,
+  .grid-col-5,
+  .grid-col-6,
+  .grid-col-4,
+  .grid-col-8 {
+    grid-column: span 12;
+  }
+
+  .portfolio-gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
+  /* Process Timeline (Continuous Vertical on Tablets/Mobile) */
+  .process-timeline {
+    margin-top: 3.5rem;
+  }
+
+  .process-steps-grid {
+    grid-template-columns: 1fr;
+    gap: 2.75rem;
+    position: relative;
+    padding-left: 3.75rem;
+  }
+
+  .process-steps-grid::before {
+    top: 10px;
+    left: 20px;
+    width: 2px;
+    height: calc(100% - 20px);
+    background-color: var(--accent);
+    opacity: 0.4;
+  }
+
+  .process-step-item {
+    position: relative;
+  }
+
+  .process-step-circle {
+    position: absolute;
+    left: -3.75rem;
+    top: 0;
+    margin-bottom: 0;
+    width: 42px;
+    height: 42px;
+    font-size: 1rem;
+    background-color: var(--bg-primary);
+    box-shadow: 0 0 0 6px var(--bg-primary);
+  }
+
+  /* Testimonials */
+  .testimonials-slider {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  /* Services detail page */
+  .service-detail-row {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    padding: 3.5rem 0;
+  }
+
+  .service-detail-row.reverse {
+    direction: ltr;
+  }
+
+  /* Journal page */
+  .journal-hero-article {
+    grid-template-columns: 1fr;
+  }
+
+  .journal-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+
+  /* Contact page */
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+  }
+
+  /* Modal Container */
+  .modal-content-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  /* Footer */
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+
+  .footer-brand-col {
+    grid-column: span 2;
+    padding-right: 0;
+  }
+}
+
+/* --- Mobile Phones (max-width: 768px) --- */
+@media (max-width: 768px) {
+  :root {
+    --fs-hero: clamp(2rem, 7.8vw, 2.7rem);
+    --fs-h1: 1.95rem;
+    --fs-h2: 1.6rem;
+    --fs-h3: 1.25rem;
+    --fs-lead: 1.02rem;
+    --gutter: 1.25rem;
+    --space-xl: 40px;
+    --space-2xl: 56px;
+    --space-3xl: 72px;
+  }
+
+  /* Fixed Header on Mobile */
+  .site-header {
+    padding: max(0.85rem, env(safe-area-inset-top)) 0 0.85rem;
+  }
+
+  .brand-logo-img {
+    height: 52px; /* Prominent and readable on mobile */
+  }
+
+  .footer-logo-img {
+    height: 58px;
+  }
+
+  /* Hero Section */
+  .hero-cinema {
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding-top: max(6.5rem, calc(env(safe-area-inset-top) + 4rem));
+    padding-bottom: max(5rem, env(safe-area-inset-bottom));
+  }
+
+  .hero-title {
+    font-size: var(--fs-hero);
+    margin-bottom: 1.25rem;
+    letter-spacing: -0.01em;
+    color: #FFFFFF !important;
+  }
+
+  .hero-statement {
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+    color: rgba(255, 255, 255, 0.95) !important;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 0.9rem;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    min-height: 52px;
+  }
+
+  .hero-controls {
+    bottom: 1.5rem;
+    left: var(--gutter);
+    gap: 1rem;
+  }
+
+  .scroll-indicator {
+    display: none;
+  }
+
+  .page-hero {
+    padding-top: max(7.5rem, calc(env(safe-area-inset-top) + 5rem));
+    padding-bottom: 3rem;
+  }
+
+  .page-hero-title {
+    font-size: 1.95rem;
+  }
+
+  /* Intro Stats */
+  .intro-stats-row {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .section-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.25rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .section-header-row .btn {
+    width: 100%;
+  }
+
+  /* Material Library */
+  .material-library-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  /* Services Grid */
+  .services-editorial-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-grid-card {
+    min-height: auto;
+    padding: 2.25rem 1.5rem;
+  }
+
+  /* Portfolio Gallery & Filter Carousel */
+  .portfolio-gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .portfolio-filters {
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: 0.75rem;
+    margin-bottom: 2.5rem;
+    flex-wrap: nowrap;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .portfolio-filters::-webkit-scrollbar {
+    display: none;
+  }
+
+  .filter-btn {
+    white-space: nowrap;
+    flex-shrink: 0;
+    padding: 0.6rem 1.25rem;
+    font-size: 0.76rem;
+  }
+
+  .project-info {
+    padding: 1.25rem 1rem 1.4rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .project-location-year {
+    text-align: left;
+    font-size: 0.78rem;
+  }
+
+  /* Visual Statement */
+  .visual-statement {
+    min-height: 55vh;
+    padding: 4.5rem var(--gutter);
+  }
+
+  .statement-quote {
+    font-size: 1.85rem;
+    line-height: 1.35;
+    color: #FFFFFF !important;
+  }
+
+  /* Journal */
+  .journal-grid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .journal-hero-body {
+    padding: 2rem 1.25rem;
+  }
+
+  .journal-card-body {
+    padding: 1.5rem 1.25rem;
+  }
+
+  /* Team */
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  /* Contact Form */
+  .contact-form-wrap {
+    padding: 2.25rem 1.25rem;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .form-group-full {
+    grid-column: span 1;
+  }
+
+  /* Modal on Mobile — Native App Bottom-Sheet / Full-Screen */
+  .modal-backdrop {
+    padding: 0;
+    align-items: flex-end;
+  }
+
+  .modal-container {
+    max-width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+    max-height: 100dvh;
+    border: none;
+    border-radius: 0;
+    transform: translateY(100%);
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .modal-backdrop.open .modal-container {
+    transform: translateY(0);
+  }
+
+  .modal-close-btn {
+    top: max(1rem, env(safe-area-inset-top));
+    right: 1rem;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: rgba(247, 245, 240, 0.95);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  }
+
+  .modal-body {
+    padding: 2rem 1.25rem max(2rem, env(safe-area-inset-bottom));
+  }
+
+  .modal-hero-img-wrap {
+    max-height: 280px;
+  }
+
+  .modal-title {
+    font-size: 1.85rem;
+  }
+
+  .modal-specs-box {
+    padding: 1.75rem 1.25rem;
+  }
+
+  /* Footer */
+  .site-footer {
+    padding-top: 4rem;
+    padding-bottom: max(2rem, env(safe-area-inset-bottom));
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+
+  .footer-brand-col {
+    grid-column: span 1;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.25rem;
+  }
+
+  .back-to-top {
+    bottom: max(1.25rem, env(safe-area-inset-bottom));
+    right: 1.25rem;
+    width: 44px;
+    height: 44px;
+  }
+}
+
+/* --- Ultra-Small Mobile Phones (max-width: 375px) --- */
+@media (max-width: 375px) {
+  :root {
+    --fs-hero: 1.85rem;
+    --gutter: 1rem;
+  }
+
+  .hero-title {
+    font-size: 1.85rem;
+    color: #FFFFFF !important;
+  }
+
+  .brand-logo-img {
+    height: 44px;
+  }
+
+  .btn {
+    padding: 0.9rem 1.5rem;
+    font-size: 0.78rem;
+  }
+}
