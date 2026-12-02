@@ -1,6 +1,6 @@
 /**
- * UTKAL AUTELIERS — MAIN APPLICATION CONTROLLER (ENHANCED LUXURY EDITION)
- * Intersection Observer reveals, Automatic Hero Slider, Back to Top, and Journal Reader.
+ * UTKAL ATELIERS — MAIN APPLICATION CONTROLLER (ENHANCED LUXURY EDITION)
+ * Intersection Observer reveals, Automatic Hero Slider, Back to Top, Careers Form, and Journal Reader.
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -170,7 +170,7 @@ document.addEventListener('DOMContentLoaded', () => {
       content: `
         <p class="text-lead" style="margin-bottom:1.5rem; font-style:italic;">How the colossal stone craftsmanship and mathematical sacred geometry of the 13th-century Konark Sun Temple inform modern, minimalist spatial sanctuaries.</p>
         <p style="margin-bottom:1.25rem;">Odisha's architectural legacy is monumental, rooted in an extraordinary command of sandstone, basalt, and celestial alignments. In ancient Kalinga temple architecture, space is not merely an empty volume to be enclosed; it is an orchestrated sequence of sensory experiences designed to evoke reverence, stillness, and elevation.</p>
-        <p style="margin-bottom:1.25rem;">At Utkal Auteliers, our central creative inquiry is: how can this profound architectural heritage live dynamically within 21st-century residential and commercial environments without descending into folkloric pastiche?</p>
+        <p style="margin-bottom:1.25rem;">At Utkal Ateliers, our central creative inquiry is: how can this profound architectural heritage live dynamically within 21st-century residential and commercial environments without descending into folkloric pastiche?</p>
         <blockquote style="border-left: 2px solid var(--accent); padding-left: 1.5rem; margin: 2rem 0; font-family: var(--font-heading); font-size: 1.4rem; font-style: italic; color: var(--text-primary);">
           "True architectural heritage is not about replicating historical ornament; it is about recapturing the emotional resonance of proportion, raw materiality, and light."
         </blockquote>
@@ -187,7 +187,7 @@ document.addEventListener('DOMContentLoaded', () => {
       content: `
         <p class="text-lead" style="margin-bottom:1.5rem; font-style:italic;">When color is subdued and ornamentation stripped away, texture becomes the sole narrator of luxury.</p>
         <p style="margin-bottom:1.25rem;">Minimalism is frequently misunderstood as emptiness or cold, clinical austerity. Yet in true luxury interior architecture, minimalism represents an uncompromising distillation: an intentional reduction that forces every remaining surface to speak with profound clarity.</p>
-        <p style="margin-bottom:1.25rem;">In our New Delhi and Bhubaneswar residences, we employ a philosophy of 'tactile restraint.' A monochromatic palette of warm alabaster, bone, and stone is brought to life through radical contrasts in surface finishes: rough-hewn stone sitting alongside microcement, open-grain fluted teak contrasting with buttery Italian aniline leather, and handloom linen drapes filtering natural sunbeams.</p>
+        <p style="margin-bottom:1.25rem;">In our Kolkata and Bhubaneswar residences, we employ a philosophy of 'tactile restraint.' A monochromatic palette of warm alabaster, bone, and stone is brought to life through radical contrasts in surface finishes: rough-hewn stone sitting alongside microcement, open-grain fluted teak contrasting with buttery Italian aniline leather, and handloom linen drapes filtering natural sunbeams.</p>
         <p style="margin-bottom:1.25rem;">Touch is our most intimate architectural sense. A space designed with tactile restraint invites the hand to linger—on a chiseled basalt edge, a warm wooden credenza, or a cool honed marble surface.</p>
       `
     },
@@ -200,7 +200,7 @@ document.addEventListener('DOMContentLoaded', () => {
       content: `
         <p class="text-lead" style="margin-bottom:1.5rem; font-style:italic;">Bridging the gap between generational artisan guilds and precision architectural CAD detailing.</p>
         <p style="margin-bottom:1.25rem;">Odisha's stone carvers are heirs to an unbroken lineage that built some of humanity’s greatest monuments. Yet in an era dominated by synthetic claddings and printed composites, authentic stonecraft has often been relegated to temples or garden statues.</p>
-        <p style="margin-bottom:1.25rem;">Utkal Auteliers collaborates directly with generational stone carvers in Lalitgiri and Puri. By pairing our studio's architectural blueprints with their intuitive mastery of the chisel, we create bespoke monolithic installations: freestanding stone fire tables, fluted sandstone entry portals, and geometric jaali screens that regulate thermal comfort while casting mesmerizing shadow plays across polished floors.</p>
+        <p style="margin-bottom:1.25rem;">Utkal Ateliers collaborates directly with generational stone carvers in Lalitgiri and Puri. By pairing our studio's architectural blueprints with their intuitive mastery of the chisel, we create bespoke monolithic installations: freestanding stone fire tables, fluted sandstone entry portals, and geometric jaali screens that regulate thermal comfort while casting mesmerizing shadow plays across polished floors.</p>
       `
     },
     'double-height': {
@@ -292,6 +292,88 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && journalModal.classList.contains('open')) {
         closeJournalArticle();
+      }
+    });
+  }
+
+  // 6. Careers Application Form & Quick Role Pre-Select (for careers.html)
+  const careerForm = document.getElementById('careerApplicationForm');
+  const careerRoleSelect = document.getElementById('careerRole');
+  const applyRoleBtns = document.querySelectorAll('.apply-role-btn');
+  const careerDemoNotice = document.getElementById('careerDemoNotice');
+
+  if (applyRoleBtns.length > 0 && careerRoleSelect && careerForm) {
+    applyRoleBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const selectedRole = btn.getAttribute('data-role');
+        if (selectedRole) {
+          careerRoleSelect.value = selectedRole;
+        }
+        const formSection = document.getElementById('careerFormSection');
+        if (formSection) {
+          formSection.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'start' });
+        }
+      });
+    });
+  }
+
+  if (careerForm) {
+    careerForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nameInput = document.getElementById('candidateName');
+      const emailInput = document.getElementById('candidateEmail');
+      const phoneInput = document.getElementById('candidatePhone');
+      const portfolioInput = document.getElementById('candidatePortfolio');
+      const noteInput = document.getElementById('candidateNote');
+
+      let valid = true;
+      const setErr = (input, errId, msg) => {
+        const errEl = document.getElementById(errId);
+        if (msg) {
+          valid = false;
+          input.classList.add('invalid');
+          if (errEl) {
+            errEl.textContent = msg;
+            errEl.classList.add('visible');
+          }
+        } else {
+          input.classList.remove('invalid');
+          if (errEl) errEl.classList.remove('visible');
+        }
+      };
+
+      setErr(nameInput, 'candidateNameError', nameInput.value.trim().length >= 2 ? '' : 'Please enter your full name.');
+      setErr(emailInput, 'candidateEmailError', /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailInput.value.trim()) ? '' : 'Please enter a valid email address.');
+      setErr(phoneInput, 'candidatePhoneError', /^[\d\s+\-()]{8,16}$/.test(phoneInput.value.trim()) ? '' : 'Please enter a valid phone number.');
+      setErr(careerRoleSelect, 'careerRoleError', careerRoleSelect.value ? '' : 'Please select an architectural discipline or role.');
+      setErr(portfolioInput, 'candidatePortfolioError', portfolioInput.value.trim().length >= 5 ? '' : 'Please share a link to your portfolio or resume.');
+
+      if (!valid) return;
+
+      if (careerDemoNotice) {
+        const escapeHtml = (str) => str.replace(/[<>&"']/g, '');
+        const candidateName = escapeHtml(nameInput.value.trim());
+        const roleLabel = escapeHtml(careerRoleSelect.options[careerRoleSelect.selectedIndex].text);
+
+        careerDemoNotice.innerHTML = `
+          <h4 style="font-size:1.25rem; margin-bottom:0.35rem;">Application Preview Ready</h4>
+          <p style="font-size:0.9rem; color:var(--text-secondary); line-height:1.65; margin-bottom:1rem;">
+            Thank you, <strong>${candidateName}</strong>. Your inquiry for <strong>${roleLabel}</strong> passed client-side validation. Because this static site operates without a backend server, nothing was transmitted or stored—please email your CV &amp; folio directly to <a href="mailto:contact@utkalateliers.com" style="color:var(--accent); text-decoration:underline;">contact@utkalateliers.com</a>.
+          </p>
+          <button type="button" id="resetCareerBtn" class="btn btn-outline" style="padding:0.6rem 1.4rem; font-size:0.78rem;">Reset Form</button>
+        `;
+        careerDemoNotice.classList.add('show');
+        careerForm.style.display = 'none';
+
+        const resetCareerBtn = document.getElementById('resetCareerBtn');
+        if (resetCareerBtn) {
+          resetCareerBtn.addEventListener('click', () => {
+            careerForm.reset();
+            careerForm.style.display = 'block';
+            careerDemoNotice.classList.remove('show');
+            careerDemoNotice.innerHTML = '';
+          });
+        }
       }
     });
   }

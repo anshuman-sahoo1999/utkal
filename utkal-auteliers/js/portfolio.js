@@ -1,5 +1,5 @@
 /**
- * UTKAL AUTELIERS — PORTFOLIO & PROJECT DETAIL CONTROLLER
+ * UTKAL ATELIERS — PORTFOLIO & PROJECT DETAIL CONTROLLER
  * Handles category filtering, interactive project drawer/modal, and project data rendering.
  */
 
@@ -39,7 +39,7 @@ const projectsData = {
     title: 'The Monolith Living Suite',
     category: 'Residential',
     typeTag: 'Modern Living Space',
-    location: 'New Delhi',
+    location: 'Kolkata',
     year: '2024',
     image: 'assets/images/image-1.png',
     overview: 'An urban penthouse designed around principles of organic minimalism. Features a custom hand-carved monolithic volcanic stone cocktail table, low-slung linen sectional seating, fluted timber acoustic partitions, and deep warm timber ceiling beams.',
@@ -129,10 +129,10 @@ const projectsData = {
     title: 'The Slate & Fluted Oak Residence',
     category: 'Residential',
     typeTag: 'Luxury Penthouse',
-    location: 'Mumbai Sea Face',
+    location: 'Bhubaneswar, Odisha',
     year: '2024',
     image: 'assets/images/image-8.png',
-    overview: 'An airy coastal apartment featuring full-height backlit fluted wood wall paneling, a book-matched silver travertine TV credenza, mustard velvet pouf accents, and sweeping glass views over the Arabian Sea.',
+    overview: 'An airy luxury apartment featuring full-height backlit fluted wood wall paneling, a book-matched silver travertine TV credenza, mustard velvet pouf accents, and sweeping glass views over tranquil botanical canopies.',
     concept: 'Linear rhythm and tactile depth. Vertical timber slats draw the eye upward to amplify vertical volume, while soft atmospheric lighting creates an intimate evening sanctuary.',
     area: '4,100 sq.ft',
     timeline: '11 Months',

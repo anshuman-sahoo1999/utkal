@@ -1,5 +1,5 @@
 /**
- * UTKAL AUTELIERS — CONTACT FORM CONTROLLER
+ * UTKAL ATELIERS — CONTACT FORM CONTROLLER
  * Comprehensive client-side validation and transparent demo submission handling.
  */
 
