@@ -7,7 +7,7 @@
 /* --- Compact Desktops / Small Laptops (max-width: 1360px) --- */
 @media (max-width: 1360px) {
   .brand-logo-img {
-    height: 60px;
+    height: 54px;
   }
 
   .nav-list {
@@ -79,13 +79,13 @@
   }
 
   .brand-logo-img {
-    height: 56px;
-    max-width: 175px;
+    height: 50px;
+    max-width: 210px;
   }
 
   .footer-logo-img {
-    height: 64px;
-    max-width: 195px;
+    height: 60px;
+    max-width: 240px;
   }
 
   .careers-culture-grid {
@@ -291,14 +291,15 @@
   }
 
   .brand-logo-img {
-    height: 48px; /* Perfectly sized for mobile viewports without crowding header */
-    max-width: 155px;
+    height: 44px; /* Perfectly sized for mobile viewports without crowding header */
+    max-width: 185px;
     object-fit: contain;
+    object-position: left center;
   }
 
   .footer-logo-img {
     height: 54px;
-    max-width: 175px;
+    max-width: 220px;
   }
 
   .hamburger-btn {
@@ -1103,8 +1104,8 @@
   }
 
   .brand-logo-img {
-    height: 44px;
-    max-width: 140px;
+    height: 40px;
+    max-width: 165px;
   }
 
   .hero-cinema {
@@ -1161,8 +1162,8 @@
   }
 
   .brand-logo-img {
-    height: 38px;
-    max-width: 125px;
+    height: 36px;
+    max-width: 145px;
   }
 
   .hamburger-btn {
