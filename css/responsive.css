@@ -45,11 +45,6 @@
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .team-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 2.5rem;
-  }
-
   .footer-top {
     grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
     gap: 3rem;
@@ -834,16 +829,6 @@
 
   .craft-title {
     font-size: 1.35rem;
-  }
-
-  .team-grid {
-    grid-template-columns: 1fr;
-    gap: 2rem;
-    margin-top: 2.5rem;
-  }
-
-  .team-photo-wrap {
-    aspect-ratio: 4/3;
   }
 
   /* --- SERVICES PAGE (services.html) --- */
